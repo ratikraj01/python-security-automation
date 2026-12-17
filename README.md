@@ -34,3 +34,18 @@ This illustrative snippet normalizes domain strings; it does not validate domain
 - Document inputs, outputs, failure modes and limitations.
 
 Individual tested scripts will be added as the project develops.
+
+## Reproducible offline demo
+
+[View the implementation and self-tests](demo.py). Requires Python 3.10+; no third-party packages, external services or API keys.
+
+```bash
+python demo.py
+python demo.py --self-test
+```
+
+**Observed result:** The demo deduplicates domain variants, produces normalized IP and SHA-256 entries, and rejects an invalid input without using any network service.
+
+**Validation:** 4 automated self-tests passed locally using Python 3.12 with synthetic fixtures. The demo also ran successfully.
+
+**Scope:** AI-assisted educational implementation. Review before operational use; the broader portfolio roadmap remains in progress.
